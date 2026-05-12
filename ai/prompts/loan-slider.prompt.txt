@@ -1,0 +1,61 @@
+Generate a NEW Playwright test only.
+
+IMPORTANT:
+- Do NOT modify existing framework files
+- Do NOT edit existing page objects
+- Do NOT edit helpers
+- Do NOT edit test-data
+- Do NOT edit existing tests
+- Use existing framework only as reference
+
+Use existing project files as reference and imports only.
+
+You MAY:
+- reuse existing page objects
+- reuse existing helper methods
+- reuse existing test-data
+- reuse existing flows
+
+You MUST NOT:
+- change current framework code
+- overwrite files
+- refactor existing implementations
+
+Generate ONLY:
+generated-tests/loan-slider.spec.js
+
+Use any existing framework resources if needed:
+- pages/
+- Helpers/
+- test-data/
+- tests/
+
+Scenario:
+1. Login with valid credentials
+2. Navigate to loan page
+3. Randomly select loan amount between R500-R5000
+4. Use only plus/minus slider controls
+5. Randomly select:
+   - 1-30 days
+   - OR 2-3 months
+6. If month term selected:
+   - Click ADD DATE
+   - Wait for salary date calendar
+   - Select random available repayment date
+7. Click Apply
+8. Verify next page loaded
+
+Technical Requirements:
+- Use async/await
+- Use page.locator()
+- Use expect assertions
+- No hardcoded waits
+- No waitForTimeout()
+- No keyboard interactions
+- No raw selectors inside spec file
+- Reuse existing framework methods where possible
+
+Output:
+- ONE new generated test file only
+- File location:
+  generated-tests/loan-slider.spec.js

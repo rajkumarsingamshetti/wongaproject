@@ -1,0 +1,153 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - paragraph [ref=e4]:
+      - text: Need cash today?
+      - img [ref=e6] [cursor=pointer]
+    - paragraph [ref=e8]: Complete your application before 5pm and get cash in your account in under 15 minutes!
+  - banner [ref=e9]:
+    - generic [ref=e11]:
+      - img "Navigate to home" [ref=e13] [cursor=pointer]
+      - generic [ref=e15]:
+        - button "Support" [ref=e16] [cursor=pointer]
+        - button "Log in" [ref=e17] [cursor=pointer]
+  - generic [ref=e20]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - paragraph [ref=e26]: What you can get
+        - paragraph [ref=e28]: New customers can apply for up to R5000 with 3 months to repay. Existing customers can apply for up to R8000 with up to 6 months to repay.
+      - generic [ref=e29]:
+        - paragraph [ref=e31]: "What you'll need:"
+        - generic [ref=e32]:
+          - generic [ref=e35]: A cellphone number
+          - generic [ref=e38]: SA ID number
+          - generic [ref=e41]: Bank account details
+          - generic [ref=e44]: Most recent proof of income
+      - generic [ref=e45]:
+        - paragraph [ref=e47]: How to apply
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]: "1"
+            - generic [ref=e52]: Choose the amount you need
+          - generic [ref=e53]:
+            - generic [ref=e54]: "2"
+            - generic [ref=e55]: Choose how long you will need to repay
+          - generic [ref=e56]:
+            - generic [ref=e57]: "3"
+            - generic [ref=e58]: Click "Apply Now" and proceed to finalise your loan
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - generic [ref=e63]: Loan Amount
+          - generic [ref=e64]:
+            - generic [ref=e65]: R
+            - textbox "Loan Amount" [ref=e67]: "2500"
+        - generic [ref=e68]:
+          - generic [ref=e69]: Loan Period
+          - generic [ref=e70]:
+            - textbox "Loan Period" [ref=e72]: "25"
+            - generic [ref=e74]: days
+      - generic [ref=e75]:
+        - generic [ref=e76]:
+          - paragraph [ref=e77]: How much do you need?
+          - generic [ref=e80]:
+            - button "-" [ref=e81] [cursor=pointer]
+            - slider "amount slider" [ref=e87]:
+              - text: ❮
+              - text: ❯
+            - button "+" [ref=e91] [cursor=pointer]
+        - generic [ref=e92]:
+          - paragraph [ref=e93]: Over how many days ?
+          - generic [ref=e96]:
+            - button "-" [ref=e97] [cursor=pointer]
+            - slider "term slider" [ref=e103]:
+              - text: ❮
+              - text: ❯
+            - button "+" [ref=e109] [cursor=pointer]
+      - generic [ref=e110]:
+        - generic [ref=e111]:
+          - generic [ref=e112]: R 3050.26
+          - paragraph [ref=e113]: 1 x Instalment
+        - generic [ref=e114]:
+          - generic [ref=e115]: 25 May 2026
+          - generic [ref=e116]: Repay date
+        - generic [ref=e117]:
+          - generic [ref=e118]: R 537.38
+          - generic [ref=e120]: Interest & Fees
+        - button "Apply Now" [ref=e122] [cursor=pointer]
+  - generic [ref=e131]:
+    - generic [ref=e132]:
+      - heading "Flexible, short term loans that give you back control." [level=1] [ref=e133]
+      - heading "Our short term loans help people manage their cash flow. If you need a quick loan to tide you over for a short while, we're here for you. Our personal loan process is simple and easy to understand. To find out more, visit how it works." [level=3] [ref=e134]:
+        - text: Our
+        - link "short term loans" [ref=e135] [cursor=pointer]:
+          - /url: /short-term-loan
+        - text: help people manage their cash flow. If you need a quick loan to tide you over for a short while, we're here for you. Our
+        - link "personal loan" [ref=e136] [cursor=pointer]:
+          - /url: /personal-loans
+        - text: process is simple and easy to understand. To find out more, visit
+        - link "how it works." [ref=e137] [cursor=pointer]:
+          - /url: /how-it-works
+    - generic [ref=e139]:
+      - generic [ref=e141]:
+        - img "Wallet icon" [ref=e142]
+        - heading "We're flexible" [level=3] [ref=e143]
+        - paragraph [ref=e144]: You can save interest by repaying your short term loan early. If things go wrong, we're here to help you find a solution.
+      - generic [ref=e146]:
+        - img "Handshake icon" [ref=e147]
+        - heading "We're committed to you" [level=3] [ref=e148]
+        - paragraph [ref=e149]: We lend responsibly, treat our customers fairly, and help people make sense of their money.
+      - generic [ref=e151]:
+        - img "Search icon" [ref=e152]
+        - heading "We're transparent" [level=3] [ref=e153]
+        - paragraph [ref=e154]: There are no hidden charges. We make all our fees completely clear upfront before you apply.
+  - generic [ref=e223]:
+    - heading "We're here to help" [level=2] [ref=e224]
+    - heading "If you've got questions, we've got answers! Visit our FAQs" [level=3] [ref=e225]:
+      - text: If you've got questions, we've got answers!
+      - link "Visit our FAQs" [ref=e226] [cursor=pointer]:
+        - /url: /help
+  - contentinfo [ref=e227]:
+    - generic [ref=e228]:
+      - generic [ref=e229]:
+        - generic [ref=e231]:
+          - paragraph [ref=e232]: Customer
+          - link "Help" [ref=e233] [cursor=pointer]:
+            - /url: /help
+          - link "Trust rating" [ref=e234] [cursor=pointer]:
+            - /url: /trust-rating
+          - link "Quick Loans" [ref=e235] [cursor=pointer]:
+            - /url: /quick-loans
+          - link "Why use us" [ref=e236] [cursor=pointer]:
+            - /url: /about
+        - generic [ref=e238]:
+          - paragraph [ref=e239]: Corporate
+          - link "About us" [ref=e240] [cursor=pointer]:
+            - /url: https://explore.wonga.co.za/
+          - link "Careers" [ref=e241] [cursor=pointer]:
+            - /url: https://explore.wonga.co.za/careers/
+          - link "News" [ref=e242] [cursor=pointer]:
+            - /url: /blog
+        - generic [ref=e244]:
+          - paragraph [ref=e245]: Legal
+          - link "Code of Practice" [ref=e246] [cursor=pointer]:
+            - /url: /code-of-practice
+          - link "Privacy" [ref=e247] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Use" [ref=e248] [cursor=pointer]:
+            - /url: /terms-of-use
+        - generic [ref=e250]:
+          - paragraph [ref=e251]: Join our community
+          - generic [ref=e252]:
+            - link "Facebook Icon" [ref=e253] [cursor=pointer]:
+              - /url: https://www.facebook.com/wongaza
+              - img "Facebook Icon" [ref=e254]
+            - link "Twitter Icon" [ref=e255] [cursor=pointer]:
+              - /url: https://twitter.com/wonga_ZA
+              - img "Twitter Icon" [ref=e256]
+            - link "Instagram Icon" [ref=e257] [cursor=pointer]:
+              - /url: https://www.instagram.com/wonga_za
+              - img "Instagram Icon" [ref=e258]
+            - link "YouTube Icon" [ref=e259] [cursor=pointer]:
+              - /url: https://www.youtube.com/wongaza
+              - img "YouTube Icon" [ref=e260]
+      - paragraph [ref=e261]: "@2019 Wonga Online (Pty) Ltd | Physical Address: 1st floor, 14 Kloof Street, Gardens, Cape Town, 8001, South Africa. Telephone: 0861 966 421 Registered in South Africa, Company no: 2019/167500/07. A registered Credit Provider, NCRCP12875."

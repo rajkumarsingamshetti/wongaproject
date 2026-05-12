@@ -1,0 +1,89 @@
+Framework Information
+
+This project uses:
+- Playwright with @playwright/test
+- Page Object Model (POM)
+- Reusable helper methods
+- Shared test data generators
+- Reusable business flows
+
+Project Structure:
+- pages/
+- Helpers/
+- test-data/
+- tests/
+- generated-tests/
+
+IMPORTANT:
+Existing framework files are READ-ONLY.
+
+AI should use existing project files as reference only.
+
+AI MAY:
+- read existing pages
+- read helpers
+- read test-data
+- read existing tests
+- reuse existing methods and flows
+- import existing page objects
+- import existing helpers
+- import existing test-data
+
+AI MUST NOT:
+- edit existing files
+- update existing code
+- overwrite existing implementations
+- refactor framework files
+- change selectors
+- modify business logic
+- modify existing page objects
+- modify helpers
+- modify test-data
+- modify existing tests
+
+Use existing framework only for:
+- reference
+- imports
+- reusable flows
+
+AI MUST:
+- generate ONLY new test files
+- place all AI-generated tests inside:
+  generated-tests/
+- keep generated tests independent
+- follow the current coding style
+
+Framework Rules:
+- Use async/await
+- Use @playwright/test
+- Use page.locator()
+- Use expect assertions
+- No hardcoded waits
+- No waitForTimeout()
+- Prefer stable selectors
+- Reuse existing login flows
+- Keep spec files small
+- Do not place raw selectors in spec files
+- Keep business logic clean
+
+Existing framework resources available:
+- All files inside pages/
+- All files inside Helpers/
+- All files inside test-data/
+- Existing tests inside tests/
+
+AI should inspect and reuse any existing:
+- page objects
+- helper methods
+- reusable flows
+- locators
+- utility methods
+- test-data generators
+
+Use the current framework implementation as reference only.
+
+Pattern:
+- Existing framework is reference-only
+- New scripts must not affect current framework
+- AI-generated scripts are temporary drafts
+- Final reusable logic can later be manually refactored by developer

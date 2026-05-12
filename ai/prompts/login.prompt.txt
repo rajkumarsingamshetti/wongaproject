@@ -1,0 +1,22 @@
+Generate a Playwright JavaScript test.
+
+Requirements:
+- Use @playwright/test
+- Use async/await
+- Include assertions
+- Use page.locator()
+- Use stable selectors
+- No hardcoded waits
+- No filesystem access
+- No shell commands
+- No external API calls
+
+Scenario:
+Verify successful login functionality.
+
+Steps:
+1. Navigate to login page
+2. Enter valid username
+3. Enter valid password
+4. Click login button
+5. Verify dashboard is visible

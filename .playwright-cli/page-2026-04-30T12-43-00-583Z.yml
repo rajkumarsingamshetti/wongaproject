@@ -1,0 +1,75 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - paragraph [ref=e4]:
+      - text: Need cash today?
+      - img [ref=e6] [cursor=pointer]
+    - paragraph [ref=e8]: Complete your application before 5pm and get cash in your account in under 15 minutes!
+  - banner [ref=e9]:
+    - generic [ref=e11]:
+      - img "Navigate to home" [ref=e13] [cursor=pointer]
+      - generic [ref=e15]:
+        - button "Support" [ref=e16] [cursor=pointer]
+        - button "Log in" [ref=e17] [cursor=pointer]
+  - generic [ref=e283]:
+    - group [ref=e285]:
+      - button "ID number login" [pressed] [ref=e286] [cursor=pointer]
+      - button "Email login" [ref=e287] [cursor=pointer]
+    - generic [ref=e288]:
+      - generic [ref=e289]:
+        - heading "Welcome back, please log in" [level=1] [ref=e290]
+        - heading "Enter your SA ID number and we’ll send you a One Time Pin (OTP)" [level=3] [ref=e291]
+      - generic [ref=e292]:
+        - paragraph [ref=e295]: SA ID number
+        - textbox "ID number" [ref=e300]
+      - generic [ref=e303]:
+        - button "Get OTP" [ref=e304] [cursor=pointer]
+        - heading "Don’t have an account? Register" [level=3] [ref=e305]:
+          - generic [ref=e306]:
+            - text: Don’t have an account?
+            - link "Register" [ref=e308] [cursor=pointer]:
+              - /url: /register
+  - contentinfo [ref=e227]:
+    - generic [ref=e228]:
+      - generic [ref=e229]:
+        - generic [ref=e231]:
+          - paragraph [ref=e232]: Customer
+          - link "Help" [ref=e233] [cursor=pointer]:
+            - /url: /help
+          - link "Trust rating" [ref=e234] [cursor=pointer]:
+            - /url: /trust-rating
+          - link "Quick Loans" [ref=e235] [cursor=pointer]:
+            - /url: /quick-loans
+          - link "Why use us" [ref=e236] [cursor=pointer]:
+            - /url: /about
+        - generic [ref=e238]:
+          - paragraph [ref=e239]: Corporate
+          - link "About us" [ref=e240] [cursor=pointer]:
+            - /url: https://explore.wonga.co.za/
+          - link "Careers" [ref=e241] [cursor=pointer]:
+            - /url: https://explore.wonga.co.za/careers/
+          - link "News" [ref=e242] [cursor=pointer]:
+            - /url: /blog
+        - generic [ref=e244]:
+          - paragraph [ref=e245]: Legal
+          - link "Code of Practice" [ref=e246] [cursor=pointer]:
+            - /url: /code-of-practice
+          - link "Privacy" [ref=e247] [cursor=pointer]:
+            - /url: /privacy
+          - link "Terms of Use" [ref=e248] [cursor=pointer]:
+            - /url: /terms-of-use
+        - generic [ref=e250]:
+          - paragraph [ref=e251]: Join our community
+          - generic [ref=e252]:
+            - link "Facebook Icon" [ref=e253] [cursor=pointer]:
+              - /url: https://www.facebook.com/wongaza
+              - img "Facebook Icon" [ref=e254]
+            - link "Twitter Icon" [ref=e255] [cursor=pointer]:
+              - /url: https://twitter.com/wonga_ZA
+              - img "Twitter Icon" [ref=e256]
+            - link "Instagram Icon" [ref=e257] [cursor=pointer]:
+              - /url: https://www.instagram.com/wonga_za
+              - img "Instagram Icon" [ref=e258]
+            - link "YouTube Icon" [ref=e259] [cursor=pointer]:
+              - /url: https://www.youtube.com/wongaza
+              - img "YouTube Icon" [ref=e260]
+      - paragraph [ref=e261]: "@2019 Wonga Online (Pty) Ltd | Physical Address: 1st floor, 14 Kloof Street, Gardens, Cape Town, 8001, South Africa. Telephone: 0861 966 421 Registered in South Africa, Company no: 2019/167500/07. A registered Credit Provider, NCRCP12875."
